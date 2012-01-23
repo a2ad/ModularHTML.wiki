@@ -1,5 +1,7 @@
 # Lista de módulos
 
+Para informações mais detalhadas de cada módulo, consulte a [tabela no Google Docs](https://docs.google.com/spreadsheet/ccc?key=0Aggni3b2jqIVdDdpdXZtMGluTk1tV0xSQmR4NkxGNFE&hl=pt_BR#gid=0) (é necessário permissão para acessar).
+
 ## Versão 1.0.0
 
 * 1.1 Logotipo
