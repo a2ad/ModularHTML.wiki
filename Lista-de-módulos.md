@@ -1,4 +1,4 @@
-# Versão 1.0.0
+## Versão 1.0.0
 
 * 1.1 Logotipo
 * 1.2 Rodapé
@@ -42,7 +42,7 @@
 * 8.19 Mensagem de informação
 * 8.20 Botão
 
-# Versão 1.1.0
+## Versão 1.1.0
 Além de todos os módulos da versão anterior.
 
 * 2.6 Carrossel
