@@ -39,6 +39,7 @@ Para informações mais detalhadas de cada módulo, consulte a [tabela no Google
 * 8.7 Checkbox
 * 8.8 Radio
 * 8.9 Select + Ação (Dropdown)
+* 8.13 Fale conosco
 * 8.14 Login (com lembrete de senha e salvar senha)
 * 8.16 Mensagem de sucesso
 * 8.17 Mensagem de erro
@@ -66,6 +67,5 @@ Além de todos os módulos da versão anterior.
 * 8.10 Select encadeado
 * 8.11 Campo de busca
 * 8.12 Cadastro
-* 8.13 Fale conosco
 * 8.15 Campo de senha (com medidor de força)
 * 8.21 Enquete
