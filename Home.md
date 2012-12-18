@@ -2,3 +2,4 @@
 
 * [[Roadmap]]
 * [[Lista de Módulos]]
+* [[Classes dos módulos]]
