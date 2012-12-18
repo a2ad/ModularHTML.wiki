@@ -3,3 +3,4 @@
 * [[Roadmap]]
 * [[Lista de Módulos]]
 * [[Classes dos módulos]]
+* [[Regras para a padronização dos nomes de classes dos módulos]]
