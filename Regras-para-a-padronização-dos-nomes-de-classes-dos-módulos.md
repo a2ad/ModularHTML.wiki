@@ -2,5 +2,5 @@
 * as palavras em nome de classe são separadas por traço simples  '-';
 * a classe do container do módulo (primeiro elemento) segue o padrão: `class="site-[nome do módulo]"`;
 * o uso do ID deve ser ponderado, usado somente quando necessário para manuseio do elemento via script e não para formtação CSS;
-* o ID deve ser único e descritivo
-* todos os itens de lista `<li>` devem ter uma classe comum com a seguinte padrão: `class="[referência ao elemento container]-item"`;
+* o ID deve ser único e descritivo;
+* todos os itens de lista `<li>` devem ter uma classe comum com o seguinte padrão: `class="[referência ao elemento container]-item"`;
