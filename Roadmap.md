@@ -9,6 +9,12 @@ Planejamento de desenvolvimento das versões do Modular HMTL. Para datas especí
 			<th>
 				<span class="caps">DESCRIÇÃO</span>
 			</th>
+			<th>
+				<span class="caps">Previsão de entrega</span>
+			</th>
+			<th>
+				<span class="caps">Entrega</span>
+			</th>
 		</tr>
 		<tr>
 			<td> 1.0.0 </td>
