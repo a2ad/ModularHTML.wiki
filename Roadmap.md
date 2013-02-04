@@ -29,37 +29,37 @@ Planejamento de desenvolvimento das versões do Modular HMTL. Para datas especí
 			<td> </td>
 		</tr>
 		<tr>
-			<td> 2.1.0 </td>
+			<td> - 2.1.0 </td>
 			<td> - Definição do workflow de uso do Modular</td>
 			<td> </td>
 			<td> </td>
 		</tr>
 		<tr>
-			<td> 2.2.0 </td>
+			<td> - 2.2.0 </td>
 			<td> - Atualização dos módulos</td>
 			<td> </td>
 			<td> </td>
 		</tr>
 		<tr>
-			<td> 2.2.1 </td>
-			<td> -.- Renovação dos códigos HTML/CSS/JS</td>
+			<td> -- 2.2.1 </td>
+			<td> -- Renovação dos códigos HTML/CSS/JS</td>
 			<td> </td>
 			<td> </td>
 		</tr>
 		<tr>
-			<td> 2.2.2 </td>
-			<td> -.- Tornar os módulos responsivos</td>
+			<td> -- 2.2.2 </td>
+			<td> -- Tornar os módulos responsivos</td>
 			<td> </td>
 			<td> </td>
 		</tr>
 		<tr>
-			<td> 2.2.3 </td>
-			<td> -.- Validação dos códigos HTML/CSS/JS</td>
+			<td> -- 2.2.3 </td>
+			<td> -- Validação dos códigos HTML/CSS/JS</td>
 			<td> </td>
 			<td> </td>
 		</tr>
 		<tr>
-			<td> 2.3.0 </td>
+			<td> - 2.3.0 </td>
 			<td> - Reestruturação dos módulos como Gists</td>
 			<td> </td>
 			<td> </td>
