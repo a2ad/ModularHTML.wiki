@@ -19,30 +19,62 @@ Planejamento de desenvolvimento das versões do Modular HMTL. Para datas especí
 		<tr>
 			<td> 1.0.0 </td>
 			<td> Funcionalidades essenciais para utilização</td>
+			<td> 03/2012</td>
+			<td> 03/2012</td>
 		</tr>
 		<tr>
 			<td> 2.0.0 </td>
-			<td> Atualizar e reestruturar todos os códigos</td>
+			<td> Atualização e reestruturação de todos os códigos</td>
+			<td> </td>
+			<td> </td>
 		</tr>
 		<tr>
 			<td> 2.1.0 </td>
-			<td> Definição do workflow de uso do Modular</td>
+			<td> - Definição do workflow de uso do Modular</td>
+			<td> </td>
+			<td> </td>
 		</tr>
 		<tr>
 			<td> 2.2.0 </td>
-			<td> Atualização e validação dos códigos</td>
+			<td> - Atualização dos módulos</td>
+			<td> </td>
+			<td> </td>
+		</tr>
+		<tr>
+			<td> 2.2.1 </td>
+			<td> -.- Renovação dos códigos HTML/CSS/JS</td>
+			<td> </td>
+			<td> </td>
+		</tr>
+		<tr>
+			<td> 2.2.2 </td>
+			<td> -.- Tornar os módulos responsivos</td>
+			<td> </td>
+			<td> </td>
+		</tr>
+		<tr>
+			<td> 2.2.3 </td>
+			<td> -.- Validação dos códigos HTML/CSS/JS</td>
+			<td> </td>
+			<td> </td>
 		</tr>
 		<tr>
 			<td> 2.3.0 </td>
-			<td> Reestruturação dos módulos como Gists</td>
+			<td> - Reestruturação dos módulos como Gists</td>
+			<td> </td>
+			<td> </td>
 		</tr>
 		<tr>
 			<td> 3.0.0 </td>
 			<td> Categorizar os módulos e incluir busca</td>
+			<td> </td>
+			<td> </td>
 		</tr>
 		<tr>
 			<td> 4.0.0 </td>
 			<td> Implementar temas base (A2siteBox e WP)</td>
+			<td> </td>
+			<td> </td>
 		</tr>
 	</tbody>
 </table>
