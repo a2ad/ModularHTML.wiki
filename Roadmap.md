@@ -12,7 +12,7 @@ Planejamento de desenvolvimento das versões do Modular HMTL. Para datas especí
 		</tr>
 		<tr>
 			<td> 1.0.0 </td>
-			<td> Primeira versão Modular HTML com funcionalidades essenciais para utilização</td>
+			<td> Funcionalidades essenciais para utilização</td>
 		</tr>
 		<tr>
 			<td> 2.0.0 </td>
