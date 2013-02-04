@@ -23,6 +23,12 @@ Planejamento de desenvolvimento das versões do Modular HMTL. Para datas especí
 			<td> 03/2012</td>
 		</tr>
 		<tr>
+			<td> Pré 2.0.0 </td>
+			<td> Revisão do conceito e levantamento dos objetivos do ModularHtml</td>
+			<td> 28/11/2012</td>
+			<td> 28/11/2012</td>
+		</tr>
+		<tr>
 			<td> 2.0.0 </td>
 			<td> Atualização e reestruturação de todos os códigos</td>
 			<td> </td>
