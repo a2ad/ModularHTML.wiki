@@ -6,8 +6,6 @@
 
 ### Definições para próxima reunião:
 
-* Organização e adequação da documentação do Modular
-
 ## Reunião 28.11.12
 ### O que foi feito:
 
