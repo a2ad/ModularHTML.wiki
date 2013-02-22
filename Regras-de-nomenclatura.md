@@ -1,6 +1,7 @@
 ## Módulos
 
-Para ciar um novo módulo, utilize a seguinte estrutura para nomeá-lo:
+Para criar um novo módulo, utilize a seguinte estrutura para nomeá-lo:
+
 (número da categoria do módulo).(número do módulo).(título-categoria-do-módulo)_(título-do-modulo-sem-espacos) --> 1.04.categoria_exemplo-de-modulo 
 
 
