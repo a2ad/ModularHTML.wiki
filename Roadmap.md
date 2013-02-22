@@ -23,64 +23,16 @@ Planejamento de desenvolvimento das versões do Modular HMTL. Para datas especí
 			<td> 03/2012</td>
 		</tr>
 		<tr>
-			<td> Pré 2.0.0 </td>
-			<td> Revisão do conceito e levantamento dos objetivos do ModularHtml</td>
-			<td> 28/11/2012</td>
-			<td> 28/11/2012</td>
-		</tr>
-		<tr>
 			<td> 2.0.0 </td>
-			<td> Atualização e reestruturação de todos os códigos</td>
-			<td> </td>
-			<td> </td>
+			<td> Documentação do projeto, atualização e reestruturação de todos os módulos</td>
+			<td> - </td>
+			<td> - </td>
 		</tr>
 		<tr>
 			<td> - 2.1.0 </td>
-			<td> - Definição do workflow de uso do Modular</td>
-			<td> 18/12/2012</td>
-			<td> 18/12/2012</td>
-		</tr>
-		<tr>
-			<td> - 2.2.0 </td>
-			<td> - Atualização dos módulos</td>
-			<td> </td>
-			<td> </td>
-		</tr>
-		<tr>
-			<td> -- 2.2.1 </td>
-			<td> -- Renovação dos códigos HTML/CSS/JS</td>
-			<td> </td>
-			<td> </td>
-		</tr>
-		<tr>
-			<td> -- 2.2.2 </td>
-			<td> -- Tornar os módulos responsivos</td>
-			<td> </td>
-			<td> </td>
-		</tr>
-		<tr>
-			<td> -- 2.2.3 </td>
-			<td> -- Validação dos códigos HTML/CSS/JS</td>
-			<td> </td>
-			<td> </td>
-		</tr>
-		<tr>
-			<td> - 2.3.0 </td>
-			<td> - Reestruturação dos módulos como Gists</td>
-			<td> </td>
-			<td> </td>
-		</tr>
-		<tr>
-			<td> 3.0.0 </td>
-			<td> Categorizar os módulos e incluir busca</td>
-			<td> </td>
-			<td> </td>
-		</tr>
-		<tr>
-			<td> 4.0.0 </td>
-			<td> Implementar temas base (A2siteBox e WP)</td>
-			<td> </td>
-			<td> </td>
+			<td> - Implementação dos módulos ao Gist</td>
+			<td> - </td>
+			<td> - </td>
 		</tr>
 	</tbody>
 </table>
