@@ -3,6 +3,6 @@
 * [[Benchmarking]]
 * [[Lista de Módulos]]
 * [Metas](https://github.com/a2comunicacao/ModularHTML/issues/milestones)
-* [[Regras para a padronização dos nomes de classes dos módulos]]
+* [[Regras de nomenclatura]]
 * [[Reuniões]]
 * [[Roadmap]]
