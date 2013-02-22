@@ -6,6 +6,11 @@
 
 ### Definições para próxima reunião:
 
+* Documentação do projeto no Github
+* Definição de metas, organização de issues e roadmap
+* Atualização dos módulos (nomenclaturas e categorias)
+
+
 ## Reunião 28.11.12
 ### O que foi feito:
 
