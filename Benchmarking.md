@@ -1,4 +1,5 @@
-Nessa apresentação do Bernard Luna, vale assistir a partir do 23min 45s, onde ele conta a história de como criou um framework para uso interno da empresa (Petrobras) e isso acabou virando o [Formee] (http://formee.org).
+##Frameworks
 
-Mais uma referência para o Modular (via @drigoteixeira):
-http://developer.locaweb.com.br/locawebstyle/
+Framework para uso interno da Petrobras - [Formee] (http://formee.org)
+
+Padrões de interface da Locaweb, contruído para ajudá-los a padronizar novos produtos da empresa. Tiveram como base o Bootstrap e fizeram alterações conforme a necessidade, utilizando ferramentas extras como Jquery e Modernizr - [Locaweb Style] (http://developer.locaweb.com.br/locawebstyle/)
