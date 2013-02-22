@@ -29,8 +29,8 @@ Planejamento de desenvolvimento das versões do Modular HMTL. Para datas especí
 			<td> - </td>
 		</tr>
 		<tr>
-			<td> - 2.1.0 </td>
-			<td> - Implementação dos módulos ao Gist</td>
+			<td> 2.1.0 </td>
+			<td> Implementação dos módulos ao Gist</td>
 			<td> - </td>
 			<td> - </td>
 		</tr>
