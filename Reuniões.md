@@ -9,6 +9,8 @@
 ## Reunião 28.11.12
 ### O que foi feito:
 
+* Documentação do projeto no Github
+
 * Apresentação da pesquisa de definições (guia de estilo x framework x biblioteca)
 * Retomamos o conceito anterior do modularHtml
 
