@@ -3,7 +3,7 @@
 Para ver os detalhes dos módulos, como nomenclatura de id's e classes, consulte a [tabela no Google Docs](https://docs.google.com/spreadsheet/ccc?key=0Aggni3b2jqIVdDdpdXZtMGluTk1tV0xSQmR4NkxGNFE&hl=pt_BR#gid=0).
 
 ## Versão 2.0
-Os módulos das versões anteriores foram organizados em categorias, renomeados e atualizados.
+Os módulos das versões anteriores foram reorganizados nas categorias, renomeados e atualizados.
 
 ### 1. Structure
 * 1.01.structure_logo
