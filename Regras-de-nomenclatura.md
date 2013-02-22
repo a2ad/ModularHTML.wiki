@@ -15,5 +15,5 @@ Para criar um novo módulo, utilize a seguinte estrutura para nomeá-lo:
 * todos os itens de lista <li> devem ter uma classe comum com o seguinte padrão: class="[referência ao elemento container]-item";
 * em módulos que há itens que variam de estado (ex. menu, abas) o item ativo é definido pela classe active ou current;
 
-Documentamos essa padronização e as particularidades dos módulos no Wordpress nesta planilha do [Google Docs] (https://docs.google.com/a/a2comunicacao.com.br/spreadsheet/ccc?key=0AjBA5ci1JEJFdFdnbkVRUG51UGpvcC1ZTWFkbmtldWc#gid=0).
+Documentamos essa padronização e suas particularidades nesta planilha do [Google Docs] (https://docs.google.com/a/a2comunicacao.com.br/spreadsheet/ccc?key=0AjBA5ci1JEJFdFdnbkVRUG51UGpvcC1ZTWFkbmtldWc#gid=0).
 
