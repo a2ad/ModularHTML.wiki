@@ -3,5 +3,4 @@
 * [[Benchmarking]]
 * [[Lista de Módulos]]
 * [Metas](https://github.com/a2comunicacao/ModularHTML/issues/milestones)
-* [[Regras de nomenclatura]]
 * [[Roadmap]]
