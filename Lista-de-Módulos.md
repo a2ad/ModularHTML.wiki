@@ -1,4 +1,4 @@
-Para ver mais informações de cada módulo, como id's e classes, consulte a tabela no [Google Docs] (https://docs.google.com/spreadsheet/ccc?key=0Aggni3b2jqIVdDdpdXZtMGluTk1tV0xSQmR4NkxGNFE&hl=pt_BR#gid=0).
+Para ver mais informações de cada módulo, como foram padronizados id's e classes, assim como particularidades dos mesmos para o Wordpress, consulte a tabela no [Google Docs] (https://docs.google.com/spreadsheet/ccc?key=0Aggni3b2jqIVdDdpdXZtMGluTk1tV0xSQmR4NkxGNFE&hl=pt_BR#gid=0).
 
 ##Versão 2.0.0
 Nesta versão, atualizamos todos os módulos anteriores os renomeamos e eles foram reorganizados em categorias.
