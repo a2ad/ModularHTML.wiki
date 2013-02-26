@@ -1,4 +1,4 @@
-Documentamos a padronização e as particularidades dos módulos no Wordpress nesta planilha do [Google Docs]. (https://docs.google.com/a/a2comunicacao.com.br/spreadsheet/ccc?key=0AjBA5ci1JEJFdFdnbkVRUG51UGpvcC1ZTWFkbmtldWc#gid=0)
+Documentamos a padronização e as particularidades dos módulos no Wordpress nesta planilha do [Google Docs] (https://docs.google.com/a/a2comunicacao.com.br/spreadsheet/ccc?key=0AjBA5ci1JEJFdFdnbkVRUG51UGpvcC1ZTWFkbmtldWc#gid=0).
 
 ##Módulos
 Os módulos deverão ser criados respeitando a seguinte estrutura:
