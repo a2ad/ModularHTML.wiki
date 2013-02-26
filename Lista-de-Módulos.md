@@ -73,8 +73,6 @@ Nesta versão, atualizamos todos os módulos anteriores os renomeamos e eles for
 * 8.18.forms_feedback-information
 * 8.19.forms_button
 
-***
-
 ## Versão 1.1.0
 Além de todos os módulos da versão anterior.
 
@@ -97,8 +95,6 @@ Além de todos os módulos da versão anterior.
 * 8.12 Cadastro
 * 8.15 Campo de senha (com medidor de força)
 * 8.21 Enquete
-
-***
 
 ## Versão 1.0.0
 
