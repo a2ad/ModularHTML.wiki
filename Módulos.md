@@ -12,8 +12,8 @@ Nesta versão, atualizamos todos os módulos anteriores os renomeamos e eles for
 * 2.02.navigation_vertical-dropdown
 * 2.03.navigation_pagination
 * 2.04.navigation_breadcrumbs
-* 2.06.navigation_tag-cloud
-* 2.07.navigation_calendar-picker
+* 2.05.navigation_tag-cloud
+* 2.06.navigation_calendar-picker
 
 ### 3. Content
 * 3.01.content_title
@@ -32,7 +32,7 @@ Nesta versão, atualizamos todos os módulos anteriores os renomeamos e eles for
 * 4.01.media_image
 * 4.02.media_slideshow
 * 4.03.media_thumbnails
-* 2.04.media_carousel
+* 4.04.media_carousel
 
 ### 5. Widget
 * 5.01.widget_tweets
