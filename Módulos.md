@@ -61,7 +61,7 @@ Nesta versão, atualizamos todos os módulos anteriores os renomeamos e eles for
 * 8.06.forms_select
 * 8.07.forms_checkbox
 * 8.08.forms_radio
-* 8.09.forms_-select-action
+* 8.09.forms_select-action
 * 8.10.forms_search-field
 * 8.11.forms_cadastre
 * 8.12.forms_contact
