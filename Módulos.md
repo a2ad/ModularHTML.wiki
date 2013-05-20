@@ -102,7 +102,7 @@ Além de todos os módulos da versão anterior.
 * 1.02 Rodapé
 * 2.01 Menu horizontal (com subitens)
 * 2.02 Menu vertical (com subitens)
-* 2.03 Páginação (com números e botões de “anterior” e “próximo”)
+* 2.03 Paginação (com números e botões de “anterior” e “próximo”)
 * 2.04 Breadcrumbs
 * 2.05 Abas
 * 2.08 Nuvem de tags
