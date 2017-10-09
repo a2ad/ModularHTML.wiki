@@ -1,12 +1,12 @@
 Documentamos a padronização e as particularidades dos módulos no Wordpress nesta planilha do [Google Docs] (https://docs.google.com/a/a2comunicacao.com.br/spreadsheet/ccc?key=0AjBA5ci1JEJFdFdnbkVRUG51UGpvcC1ZTWFkbmtldWc#gid=0).
 
-##Módulos
+## Módulos
 Os módulos deverão ser criados respeitando a seguinte estrutura:
 
 (número da categoria do módulo).(número do módulo).(título-categoria-do-módulo)_(título-do-modulo-sem-espacos) --> 1.04.categoria_exemplo-de-modulo 
 
 
-##Classes dos módulos
+## Classes dos módulos
 
 * todas as classes devem ser em inglês;
 * as palavras em nome de classe são separadas por traço simples `-`;
